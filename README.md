@@ -1,9 +1,6 @@
-# Additional Software
+# Additional-software
 
-Robot and hardware support software that is useful across projects.
-
-This repository is organized by software type so new tools can be added without
-mixing them into robot-specific repositories.
+다른 로봇에도 붙여 쓸 수 있게 USB 릴레이 제어를 ROS 2 패키지로 따로 모았습니다. 릴레이 1~3은 빨강·노랑·초록 신호에, 4번은 계속 켜기와 점멸을 바꾸는 데 썼습니다. 파일과 토픽 명령 예시는 [패키지 README](ros2/usb_relay_controller/README.md)에 있습니다.
 
 ## Layout
 
